@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Felix Udeine | Full-Stack Software Engineer</title>
+    <meta name="description" content="Felix Udeine is a full-stack software engineer with 6+ years building web and mobile products across fintech, legal tech, enterprise software and automation. React, TypeScript, Next.js, Node.js, Laravel, FastAPI, PostgreSQL." />
+    <meta name="author" content="Felix Udeine" />
+    <meta name="theme-color" content="#05060a" />
+    <link rel="icon" type="image/png" href="/fe.png" />
+    <link rel="apple-touch-icon" href="/fe.png" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://felix-folio.netlify.app/" />
+    <meta property="og:title" content="Felix Udeine | Full-Stack Software Engineer" />
+    <meta property="og:description" content="I build reliable, production-grade web and mobile products, from payments and e-invoicing to remote notarization." />
+    <meta property="og:image" content="https://felix-folio.netlify.app/profile.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body class="bg-ink-950 text-slate-300 antialiased">
+    <!-- Static copy of the contact form so Netlify Forms detects it at deploy time -->
+    <form name="contact" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input type="text" name="name" />
+      <input type="email" name="email" />
+      <input type="text" name="company" />
+      <textarea name="message"></textarea>
+      <input name="bot-field" />
+    </form>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
