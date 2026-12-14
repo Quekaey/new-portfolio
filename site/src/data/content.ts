@@ -114,7 +114,7 @@ export const experience: Role[] = [
   {
     title: "Software / Applications Developer",
     company: "Layer3 Limited",
-    period: "2022",
+    period: "2022 – 2025",
     location: "Abuja, Nigeria",
     points: [
       "Developed internal and customer-facing applications for payments, enterprise integrations and operational automation.",
@@ -328,6 +328,60 @@ export const projects: Project[] = [
   },
 ];
 
+export type Testimonial = { name: string; role: string; image: string; quote: string; show?: boolean };
+
+export const testimonials: Testimonial[] = [
+  {
+    name: "Md. Joynal Abdin",
+    role: "Executive Secretary, Dhaka Chamber (DCCI)",
+    image: "/images/reviews/abdin.jpg",
+    quote: "He knows the right web development tools, a problem-solver with a can-do attitude. Our project was a success! Good job.",
+  },
+  {
+    name: "Mobolade Akinlua",
+    role: "Software Engineer, Access Bank Plc",
+    image: "/images/reviews/mobolade.jpg",
+    quote:
+      "I have worked with Felix on several occasions. He has great skills and the instinct to make present-day technology work successfully. He understands technical concepts and knows how to apply them in numerous settings.",
+  },
+  {
+    name: "Jennifer Ahize",
+    role: "People · Product · Process",
+    image: "/images/reviews/jenifer.jpg",
+    quote:
+      "Felix delivers awesome UI/UX designs. I love the fact that he is highly skilled and invests a lot in acquiring knowledge. I recommend the quality of his work.",
+  },
+  {
+    name: "Damaris Onyendi",
+    role: "Account Management Executive · Entrepreneur",
+    image: "/images/reviews/damaris.jpg",
+    quote: "He believes in his work, and stays fully invested in seeing a project from initiation to close.",
+  },
+  {
+    name: "Stella Uddin (ANIPR)",
+    role: "Digital Marketer · Customer Service",
+    image: "/images/reviews/stella.jpg",
+    quote:
+      "He has good data analysis and interpretation skills when it comes to digital marketing, and handles any kind of marketing platform, audience and content. Timely delivery and always meets deadlines.",
+  },
+  {
+    name: "Fatimah Oladipo (ACIPM)",
+    role: "Talent Acquisition Specialist",
+    image: "/images/reviews/fatimah.jpg",
+    quote:
+      "His specialties are identifying, developing and managing high-performance teams, business development, market research and strategy, project management, client engagement, and innovative, creative problem solving.",
+  },
+  {
+    // Hidden: the old site's text here described Dato himself rather than Felix's work.
+    // Set show to true (and replace the quote with his actual words about you) to display it.
+    name: "Dato Dr. Shahril Haniffa",
+    role: "Managing Director, MAHSA University",
+    image: "/images/reviews/datto.jpg",
+    quote: "Experienced Educational Consultant with a demonstrated history of working in the education management industry.",
+    show: false,
+  },
+];
+
 export const awards = [
   { title: "CEO's Award for Excellence", org: "Layer3 Limited", year: "2024" },
   { title: "Silent Hero Award", org: "Layer3 Limited", year: "2025" },
@@ -346,5 +400,6 @@ export const nav = [
   { id: "experience", label: "Experience" },
   { id: "work", label: "Work" },
   { id: "skills", label: "Skills" },
+  { id: "reviews", label: "Reviews" },
   { id: "contact", label: "Contact" },
 ];

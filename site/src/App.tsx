@@ -8,6 +8,7 @@ import CaseStudies from "./components/CaseStudies";
 import Projects from "./components/Projects";
 import Skills from "./components/Skills";
 import Recognition from "./components/Recognition";
+import Testimonials from "./components/Testimonials";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 
@@ -31,6 +32,7 @@ export default function App() {
         <Projects />
         <Skills />
         <Recognition />
+        <Testimonials />
         <Contact />
       </main>
       <Footer />
