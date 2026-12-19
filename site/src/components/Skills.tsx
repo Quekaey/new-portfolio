@@ -16,9 +16,9 @@ export default function Skills() {
           intro="Comfortable across the whole product surface, from database schema to pixel, and from CI pipeline to production server."
         />
 
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {skillGroups.map((g, gi) => (
-            <Reveal key={g.title} delay={(gi % 4) * 0.08} className="card card-hover p-6">
+            <Reveal key={g.title} delay={(gi % 3) * 0.08} className="card card-hover p-6">
               <div className="flex items-center justify-between">
                 <h3 className="text-base font-semibold">{g.title}</h3>
                 <span className="font-mono text-xs text-slate-600">{String(gi + 1).padStart(2, "0")}</span>

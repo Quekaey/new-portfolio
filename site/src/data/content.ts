@@ -48,6 +48,7 @@ export const skillGroups = [
   { title: "Testing & Security", items: ["Jest", "Vitest", "PHPUnit", "JWT", "OAuth", "RBAC", "Sanctum"] },
   { title: "APIs & Integrations", items: ["REST APIs", "Webhooks", "Stripe", "Paystack", "Flutterwave", "VTpass", "Odoo 17"] },
   { title: "AI & Automation", items: ["Ollama", "n8n", "Chatwoot", "LLM integration", "Workflow automation"] },
+  { title: "SEO", items: ["Technical SEO", "On-page SEO", "XML sitemaps", "Site speed optimization", "Mobile responsiveness", "Analytics integration"] },
 ];
 
 export const marquee = [
