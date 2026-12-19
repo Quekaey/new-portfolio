@@ -101,29 +101,41 @@ for k, v in [
 heading("Professional Experience")
 roles = [
     ("Full-Stack Developer | Notairex", "2026 – Present | Remote (Texas, USA)", [
-        "Engineer a remote online notarization and e-signature platform using React, Strapi, and PostgreSQL, supporting end-to-end digital notarization.",
-        "Implement identity verification, live video sessions, document signing, appointment scheduling, and Stripe payment workflows.",
-        "Build role-based dashboards tailored to customers, notaries, and administrators.",
+        "Engineering a remote online notarization (RON) and e-signature platform with React, Strapi, and PostgreSQL that takes clients from booking to a fully notarized document, entirely online.",
+        "Built identity verification, live video notary sessions, document signing, appointment scheduling, and Stripe payments into one seamless workflow.",
+        "Designed role-based dashboards for customers, notaries, and administrators, each showing exactly what that user needs to act on.",
     ]),
     ("Frontend Developer | SevnBytes Technologies", "2025 – 2026 | Remote contract, Abuja, Nigeria", [
-        "Led React frontend delivery, translating designs into reusable, responsive components and integrating backend APIs.",
-        "Improved usability and cross-browser compatibility through iterative testing, code reviews, and performance optimization.",
+        "Led frontend delivery in React, turning designs into a reusable, responsive component library wired to backend REST APIs.",
+        "Raised usability and cross-browser reliability through iterative testing, code reviews, and focused performance optimization.",
+        "Integrated REST APIs with consistent loading, error, and empty states, and handled authenticated routes and form validation across the app.",
+        "Worked closely with designers and backend engineers in a remote team, estimating tasks, reviewing pull requests, and shipping features in regular releases.",
     ]),
     ("Web Developer | Nocsys Cloud", "2024 | Project engagement, Izmir, Turkey", [
-        "Developed Node.js/Express APIs, MongoDB models, AWS Lambda processing, analytics visualizations, and CI/CD workflows for an IoT energy management platform.",
-        "Improved data-processing speed by 50% through serverless architecture and efficient API design.",
+        "Developed Node.js/Express APIs, MongoDB models, AWS Lambda processing, analytics visualizations, and CI/CD workflows for an IoT energy-management platform.",
+        "Improved data-processing speed by 50% through a serverless architecture and efficient API design.",
+        "Designed MongoDB schemas for device readings, sites, and users, and built aggregation queries that power the platform's consumption reports.",
+        "Built interactive dashboards and charts that turn raw IoT energy data into clear usage trends for end users.",
+        "Set up CI/CD pipelines for automated testing and deployment, and documented the APIs for the wider engineering team.",
     ]),
-    ("Web Developer | Reaco Business Consults", "2023 | Contract / project-based, Abuja, Nigeria", [
-        "Translated client requirements into responsive web applications, maintained consistent visual systems, and resolved production issues through quality assurance.",
+    ("Web Developer | Reaco Business Consults", "2023 | Remote contract, Abuja, Nigeria", [
+        "Translated client requirements into responsive web applications, maintained consistent visual systems, and resolved production issues through rigorous QA.",
+        "Built and maintained company and client websites, from page layouts and content structure to contact and enquiry forms.",
+        "Improved site speed, on-page SEO, and mobile responsiveness across existing web properties.",
+        "Managed hosting, domains, and routine updates, and handled post-launch fixes and content changes for clients.",
     ]),
-    ("Software / Applications Developer | Layer3 Limited", "2022 – 2025 | Abuja, Nigeria", [
+    ("Software / Applications Developer | Layer3 Limited", "2022 – 2025 | Remote contract, Abuja, Nigeria", [
         "Developed internal and customer-facing applications for payments, enterprise integrations, and operational automation.",
-        "Built a corporate platform with Next.js 14, FastAPI, and MongoDB, integrating SEO, analytics, automated sitemaps, and Ubuntu/Nginx deployment.",
-        "Engineered FastAPI middleware for Odoo 17 e-invoicing across nine FIRS API endpoints, including authentication, webhooks, retries, invoice status tracking, and IRN updates.",
-        "Delivered Laravel integrations for ISP customer services and payments; contributed to platform planning, stakeholder coordination, and junior developer mentoring.",
+        "Built a corporate platform with Next.js 14, FastAPI, and MongoDB, including SEO, analytics, automated sitemaps, and Ubuntu/Nginx deployment.",
+        "Engineered FastAPI middleware for Odoo 17 e-invoicing across nine FIRS API endpoints, covering authentication, webhooks, retries, invoice status tracking, and IRN updates.",
+        "Delivered Laravel integrations for ISP customer services and payments, and contributed to platform planning, stakeholder coordination, and mentoring junior developers.",
     ]),
-    ("Software Developer | Brandz Digital", "2020 – 2022 | Abuja, Nigeria", [
-        "Delivered Django and React applications that improved user engagement by 30% and automated deployment workflows that reduced time to market by 25%.",
+    ("Software Developer | Brandz Digital", "2020 – 2022 | Remote contract, Abuja, Nigeria", [
+        "Delivered Django and React applications that improved user engagement by 30%.",
+        "Automated deployment workflows that reduced time to market by 25%.",
+        "Built Django REST APIs, data models, and admin tooling behind client-facing React frontends.",
+        "Turned client briefs and designs into responsive, accessible interfaces, working directly with stakeholders on scope and feedback.",
+        "Maintained and extended live client projects, fixing bugs, adding features, and keeping dependencies up to date.",
     ]),
 ]
 for t, m, bs in roles:

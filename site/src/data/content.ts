@@ -35,7 +35,7 @@ export const socials = [
 export const stats = [
   { value: 6, suffix: "+", label: "Years shipping software" },
   { value: 10, suffix: "+", label: "Teams & companies" },
-  { value: 40, suffix: "+", label: "Projects delivered" },
+  { value: 50, suffix: "+", label: "Projects delivered" },
   { value: 2, suffix: "", label: "Excellence awards" },
 ];
 
@@ -87,8 +87,10 @@ export const experience: Role[] = [
     points: [
       "Led frontend delivery in React, turning designs into a reusable, responsive component library wired to backend REST APIs.",
       "Raised usability and cross-browser reliability through iterative testing, code reviews and focused performance optimization.",
+      "Integrated REST APIs with consistent loading, error and empty states, and handled authenticated routes and form validation across the app.",
+      "Worked closely with designers and backend engineers in a remote team, estimating tasks, reviewing pull requests and shipping features in regular releases.",
     ],
-    stack: ["React", "TypeScript", "Tailwind CSS", "REST APIs"],
+    stack: ["React", "TypeScript", "Tailwind CSS", "REST APIs", "Git"],
   },
   {
     title: "Web Developer",
@@ -98,6 +100,9 @@ export const experience: Role[] = [
     points: [
       "Developed Node.js/Express APIs, MongoDB models, AWS Lambda processing, analytics visualizations and CI/CD workflows for an IoT energy-management platform.",
       "Improved data-processing speed by 50% through a serverless architecture and efficient API design.",
+      "Designed MongoDB schemas for device readings, sites and users, and built aggregation queries that power the platform's consumption reports.",
+      "Built interactive dashboards and charts that turn raw IoT energy data into clear usage trends for end users.",
+      "Set up CI/CD pipelines for automated testing and deployment, and documented the APIs for the wider engineering team.",
     ],
     stack: ["Node.js", "Express", "MongoDB", "AWS Lambda", "CI/CD"],
   },
@@ -105,17 +110,20 @@ export const experience: Role[] = [
     title: "Web Developer",
     company: "Reaco Business Consults",
     period: "2023",
-    location: "Contract · Abuja, Nigeria",
+    location: "Remote contract · Abuja, Nigeria",
     points: [
       "Translated client requirements into responsive web applications, maintained consistent visual systems, and resolved production issues through rigorous QA.",
+      "Built and maintained company and client websites, from page layouts and content structure to contact and enquiry forms.",
+      "Improved site speed, on-page SEO and mobile responsiveness across existing web properties.",
+      "Managed hosting, domains and routine updates, and handled post-launch fixes and content changes for clients.",
     ],
-    stack: ["React", "Responsive UI", "QA"],
+    stack: ["React", "WordPress", "Responsive UI", "SEO", "QA"],
   },
   {
     title: "Software / Applications Developer",
     company: "Layer3 Limited",
     period: "2022 – 2025",
-    location: "Abuja, Nigeria",
+    location: "Remote contract · Abuja, Nigeria",
     points: [
       "Developed internal and customer-facing applications for payments, enterprise integrations and operational automation.",
       "Built a corporate platform with Next.js 14, FastAPI and MongoDB, including SEO, analytics, automated sitemaps and Ubuntu/Nginx deployment.",
@@ -128,12 +136,15 @@ export const experience: Role[] = [
     title: "Software Developer",
     company: "Brandz Digital",
     period: "2020 – 2022",
-    location: "Abuja, Nigeria",
+    location: "Remote contract · Abuja, Nigeria",
     points: [
       "Delivered Django and React applications that improved user engagement by 30%.",
       "Automated deployment workflows that reduced time to market by 25%.",
+      "Built Django REST APIs, data models and admin tooling behind client-facing React frontends.",
+      "Turned client briefs and designs into responsive, accessible interfaces, working directly with stakeholders on scope and feedback.",
+      "Maintained and extended live client projects, fixing bugs, adding features and keeping dependencies up to date.",
     ],
-    stack: ["Django", "React", "CI/CD"],
+    stack: ["Django", "Python", "React", "PostgreSQL", "CI/CD"],
   },
 ];
 
@@ -173,158 +184,6 @@ export const caseStudies = [
     problem: "A transport operator was selling seats manually, with no visibility into bookings or revenue.",
     build: "A multi-platform booking system with seat selection, QR ticket validation, wallets, payments, mobile workflows for staff and admin reporting.",
     stack: ["Laravel", "React", "React Native"],
-  },
-];
-
-export type Project = {
-  title: string;
-  description: string;
-  image: string;
-  live?: string;
-  code?: string;
-  tags: string[];
-  category: "Client" | "Web App" | "UI/UX";
-};
-
-const img = (id: string) => `https://cdn.sanity.io/images/a3hqz1v8/production/${id}?w=800&auto=format&q=75`;
-
-export const projects: Project[] = [
-  {
-    title: "KayaHelp",
-    description: "A service marketplace that connects customers with vetted, trusted professionals for every home and business need.",
-    image: img("46aa9a8915ac967aadc43716d2271c1396b04534-1920x1279.jpg"),
-    live: "https://www.kaya.help/",
-    tags: ["Marketplace", "Web App"],
-    category: "Client",
-  },
-  {
-    title: "YawaSOS",
-    description: "An emergency-response platform that closes the time gap between an incident and on-time assistance.",
-    image: img("7e9d1985f00efde894d6e2289afe0f11a3dba831-1920x1279.jpg"),
-    live: "https://yawasos.com/",
-    tags: ["Web App", "Emergency"],
-    category: "Client",
-  },
-  {
-    title: "Dillali",
-    description: "Invoice management for business owners, covering income, expenses, clients, teams and products in one dashboard.",
-    image: img("47da0f0437487d119b74dcc4c84b1f3fa2c56548-1440x1024.jpg"),
-    live: "https://www.dillali.com/",
-    code: "https://www.behance.net/gallery/141176313/dillali",
-    tags: ["SaaS", "Fintech"],
-    category: "Client",
-  },
-  {
-    title: "Oviteg Multivision",
-    description: "A cloud-based school management platform that automates a school's day-to-day operations.",
-    image: img("ada8f06b764c78afb0dc670c5404bd28f3086648-1666x895.png"),
-    live: "https://ovitegmv.com/",
-    tags: ["CMS", "EdTech"],
-    category: "Client",
-  },
-  {
-    title: "TikTik",
-    description: "A TikTok-style video platform with Google auth, uploads, comments, likes, category filtering and search.",
-    image: img("d0f3ad55a164dab41b8a14f9738128e0613cc466-1301x796.jpg"),
-    live: "https://project-tiktik.vercel.app/",
-    code: "https://github.com/Quekaey/tiktik-app",
-    tags: ["React", "Google Auth"],
-    category: "Web App",
-  },
-  {
-    title: "Figma Clone",
-    description: "Real-time collaborative design canvas with live cursors, cursor chat, comments, reactions and shape drawing.",
-    image: img("b99a875ea0a2f2141418ecc095ae9cbe22f537ec-1280x720.png"),
-    code: "https://github.com/Quekaey/figma_clone",
-    tags: ["React", "Real-time"],
-    category: "Web App",
-  },
-  {
-    title: "LinkedIn Clone",
-    description: "Built from scratch with Next.js middleware, NextAuth, MongoDB, Recoil and Tailwind, deployed on Vercel.",
-    image: img("69b9f1057041fbd10dc4379dc0a41deb11743440-1597x829.jpg"),
-    live: "https://linkedin-clone-yt-zeta.vercel.app/",
-    code: "https://github.com/Quekaey/linkedin-clone-yt",
-    tags: ["Next.js", "MongoDB", "NextAuth"],
-    category: "Web App",
-  },
-  {
-    title: "Admin Dashboard",
-    description: "A React admin suite with theming, data tables, charts, calendar and Kanban, using Syncfusion components.",
-    image: img("038bb608984dae6bf7b51bf8020fd09fac2e1925-1366x800.jpg"),
-    live: "https://dashboard-syncfusion.netlify.app",
-    code: "https://github.com/Quekaey/dashboard-syncfusion",
-    tags: ["React", "Syncfusion"],
-    category: "Web App",
-  },
-  {
-    title: "Car Showcase",
-    description: "A Next.js 13 + TypeScript app that pulls live car data from RapidAPI with search, filters and pagination.",
-    image: img("88260bb6b71d45bf246297bab8091bc00e8b62f7-1581x824.jpg"),
-    live: "https://car-showcase-quekaey.vercel.app/",
-    code: "https://github.com/Quekaey/car_showcase",
-    tags: ["Next.js", "TypeScript", "Tailwind"],
-    category: "Web App",
-  },
-  {
-    title: "Lyric Music",
-    description: "A Spotify-inspired music app with a full player, lyrics, discovery, search and charts by location.",
-    image: img("9f2b5be1a69329ccc91a791db5f51c49576c0d8d-1589x817.jpg"),
-    live: "https://que-music-player.vercel.app/",
-    code: "https://github.com/Quekaey/music_player_p",
-    tags: ["React", "Redux"],
-    category: "Web App",
-  },
-  {
-    title: "Full-Stack E-commerce",
-    description: "A fully responsive store with cart, checkout and end-to-end Stripe payment integration.",
-    image: img("196209a332f47c8f7eac9d1176cb984679031f5d-1381x811.png"),
-    code: "https://github.com/Quekaey/ecommerce",
-    tags: ["React", "Stripe"],
-    category: "Web App",
-  },
-  {
-    title: "3D Portfolio",
-    description: "An interactive 3D portfolio built with Three.js, Tailwind CSS and Framer Motion.",
-    image: img("110c99521dd2c27e0d376577bc9c62f2acf422ce-1580x791.jpg"),
-    live: "https://f-folio-dd.netlify.app/",
-    code: "https://github.com/Quekaey/3d_portfolio",
-    tags: ["Three.js", "React", "Framer Motion"],
-    category: "Web App",
-  },
-  {
-    title: "Real Estate",
-    description: "Rental and for-sale listings with advanced filtering, property detail pages and image carousels.",
-    image: img("36253bcd7c8d1128bfa598c5d4c03e6df8cb255c-1366x800.jpg"),
-    live: "https://realestate-seven.vercel.app/",
-    code: "https://github.com/Quekaey/realestate",
-    tags: ["React", "REST API"],
-    category: "Web App",
-  },
-  {
-    title: "CRM Dashboard",
-    description: "UI design and build for a cloud CRM targeting entry-level business enterprises.",
-    image: img("067042d817776b5b53116492e748e8c39b46ed30-1920x1129.jpg"),
-    live: "https://www.behance.net/gallery/144162739/CRM-Dashboard",
-    code: "https://github.com/Quekaey/crm-dashboard-gatsby",
-    tags: ["Figma", "Gatsby"],
-    category: "UI/UX",
-  },
-  {
-    title: "EduTech",
-    description: "A multilingual learning-platform design that helps institutions deliver great digital learning.",
-    image: img("ae3e16355a0b2863341ec1980fe6bdd1a7fd0830-1440x1024.jpg"),
-    live: "https://www.behance.net/gallery/140897731/EduTech",
-    tags: ["Figma", "Product Design"],
-    category: "UI/UX",
-  },
-  {
-    title: "Travel Buddy",
-    description: "A mobile app design for meeting fellow travellers, making friends and finding local guides.",
-    image: img("b95d617ad300d5932d65a3cb72760d94d917af25-966x896.jpg"),
-    live: "https://www.behance.net/gallery/139870301/Travel-Buddy",
-    tags: ["Mobile", "Figma"],
-    category: "UI/UX",
   },
 ];
 
@@ -395,10 +254,181 @@ export const education = {
   honours: "Upper Second Class Honours",
 };
 
+export type LiveWork = {
+  title: string;
+  url: string;
+  region: string;
+  type: string;
+  group: "Platforms" | "Business" | "Ecommerce & Booking" | "Tech & IT";
+  description: string;
+  tags: string[];
+  image: string;
+  featured?: boolean;
+};
+
+const live = (slug: string) => `/images/live/${slug}.jpg`;
+
+export const liveWorks: LiveWork[] = [
+  {
+    title: "Janus Payroll",
+    url: "https://januspayroll.com/",
+    region: "Nigeria",
+    type: "Fintech · Payroll SaaS",
+    group: "Platforms",
+    description:
+      "Payroll infrastructure for Nigerian companies: statutory PAYE, pension, NHF and NHIS computed per state, maker-checker approvals, bank-transfer disbursement and an immutable audit trail.",
+    tags: ["React", "Fintech", "Compliance"],
+    image: live("janus-payroll"),
+    featured: true,
+  },
+  {
+    title: "KayaHelp",
+    url: "https://www.kaya.help/",
+    region: "Nigeria",
+    type: "Service marketplace",
+    group: "Platforms",
+    description:
+      "A marketplace for booking ID-verified local artisans, with job tracking and escrow-style payments released only when the customer confirms the work is done.",
+    tags: ["Next.js", "Marketplace", "Payments"],
+    image: live("kayahelp"),
+    featured: true,
+  },
+  {
+    title: "Ratio Energy",
+    url: "https://ratio.energy/",
+    region: "International",
+    type: "Energy tech · AI platform",
+    group: "Platforms",
+    description:
+      "Platform site for an energy-storage company whose AI tools cover the whole project lifecycle: investment simulation, real-time battery management and automated market trading.",
+    tags: ["Next.js", "Energy tech", "AI"],
+    image: live("ratio-energy"),
+    featured: true,
+  },
+  {
+    title: "WearInLaw",
+    url: "https://wearinlaw.com/",
+    region: "Pakistan",
+    type: "Fashion ecommerce",
+    group: "Ecommerce & Booking",
+    description:
+      "A fashion storefront built around collection browsing, product discovery, bestsellers and a clear, mobile-friendly path from product to checkout.",
+    tags: ["WordPress", "WooCommerce", "Elementor"],
+    image: live("wearinlaw"),
+    featured: true,
+  },
+  {
+    title: "Adventures in Unspoiled Spain",
+    url: "https://adventuresinunspoiledspain.com/",
+    region: "Spain",
+    type: "Travel & booking",
+    group: "Ecommerce & Booking",
+    description:
+      "A content-rich travel site that takes visitors from inspiration to tour details, dates and booking for small-group day trips from Madrid.",
+    tags: ["WordPress", "WooCommerce", "Booking flow"],
+    image: live("unspoiled-spain"),
+    featured: true,
+  },
+  {
+    title: "USA Industrial Motor Repair",
+    url: "https://usamotorrepair.com/",
+    region: "USA",
+    type: "Industrial services",
+    group: "Business",
+    description:
+      "A lead-generation site that puts emergency service information, nationwide capability and fast-quote actions in front of industrial buyers.",
+    tags: ["WordPress", "Elementor", "Lead generation"],
+    image: live("usa-motor-repair"),
+    featured: true,
+  },
+  {
+    title: "Sullivans Aircon & Refrigeration",
+    url: "https://sullivansac.com/",
+    region: "South Africa",
+    type: "Service business",
+    group: "Business",
+    description:
+      "A modern presence for a cooling and refrigeration company, giving residential and commercial visitors a direct route to services, past work and contact.",
+    tags: ["Next.js", "React", "Responsive UI"],
+    image: live("sullivans"),
+  },
+  {
+    title: "fluxxIT",
+    url: "https://www.fluxxit.net/",
+    region: "Belgium",
+    type: "IT consultancy",
+    group: "Tech & IT",
+    description: "Corporate site for an IT consultancy, with service pages and an insights blog.",
+    tags: ["WordPress", "Elementor"],
+    image: live("fluxxit"),
+  },
+  {
+    title: "Easytect",
+    url: "https://easytect.de/",
+    region: "Germany",
+    type: "IT services",
+    group: "Tech & IT",
+    description: "German-language site for an IT, accounting and marketing services provider.",
+    tags: ["WordPress", "Elementor"],
+    image: live("easytect"),
+  },
+  {
+    title: "Hubcom",
+    url: "https://hubcom.co/",
+    region: "International",
+    type: "Technology",
+    group: "Tech & IT",
+    description: "Corporate website presenting a technology company's products, platforms and solutions.",
+    tags: ["WordPress", "Elementor"],
+    image: live("hubcom"),
+  },
+  {
+    title: "SharkStack",
+    url: "https://sharkstack.dev/",
+    region: "USA",
+    type: "Development studio",
+    group: "Tech & IT",
+    description: "Studio website for a full-stack development and AI integration team.",
+    tags: ["React", "Vite"],
+    image: live("sharkstack"),
+  },
+  {
+    title: "Northwest Gear Repair",
+    url: "https://northwestgearrepair.com/",
+    region: "USA",
+    type: "Industrial services",
+    group: "Business",
+    description: "Lead-generation site for gearbox and pump repair, with a quote form above the fold.",
+    tags: ["WordPress", "Elementor"],
+    image: live("northwest-gear-repair"),
+  },
+  {
+    title: "Native Book Publishers",
+    url: "https://nativebookpublishers.com/",
+    region: "USA",
+    type: "Publishing",
+    group: "Business",
+    description: "Service website for a book writing, editing and publishing company, built around lead capture.",
+    tags: ["Lead capture", "Service pages"],
+    image: live("native-book-publishers"),
+  },
+  {
+    title: "Campus Karolina",
+    url: "https://campuskarolina.com.pl/",
+    region: "Poland",
+    type: "Hospitality",
+    group: "Ecommerce & Booking",
+    description: "Polish-language site for a lakeside holiday resort, with cabins, camping, attractions and pricing.",
+    tags: ["WordPress", "Divi"],
+    image: live("campus-karolina"),
+  },
+];
+
 export const nav = [
   { id: "about", label: "About" },
   { id: "experience", label: "Experience" },
   { id: "work", label: "Work" },
+  { id: "live", label: "Live works" },
   { id: "skills", label: "Skills" },
   { id: "reviews", label: "Reviews" },
   { id: "contact", label: "Contact" },

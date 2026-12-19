@@ -43,7 +43,7 @@ export default function Hero() {
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-70" />
               <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-400" />
             </span>
-            Available for full-time & contract roles
+            Available for remote roles
           </motion.div>
 
           <motion.p

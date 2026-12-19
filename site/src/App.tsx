@@ -5,7 +5,7 @@ import Stats from "./components/Stats";
 import About from "./components/About";
 import Experience from "./components/Experience";
 import CaseStudies from "./components/CaseStudies";
-import Projects from "./components/Projects";
+import LiveWorks from "./components/LiveWorks";
 import Skills from "./components/Skills";
 import Recognition from "./components/Recognition";
 import Testimonials from "./components/Testimonials";
@@ -29,7 +29,7 @@ export default function App() {
         <About />
         <Experience />
         <CaseStudies />
-        <Projects />
+        <LiveWorks />
         <Skills />
         <Recognition />
         <Testimonials />

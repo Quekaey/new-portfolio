@@ -49,7 +49,7 @@ export default function Nav() {
           <span className="hidden font-display text-sm font-semibold text-slate-100 sm:block">Felix Udeine</span>
         </a>
 
-        <nav className="hidden items-center gap-1 md:flex" aria-label="Primary">
+        <nav className="hidden items-center gap-1 lg:flex" aria-label="Primary">
           {nav.map(({ id, label }) => (
             <a
               key={id}
@@ -70,7 +70,7 @@ export default function Nav() {
           </div>
           <button
             type="button"
-            className="grid h-10 w-10 place-items-center rounded-full border border-white/10 text-slate-200 md:hidden"
+            className="grid h-10 w-10 place-items-center rounded-full border border-white/10 text-slate-200 lg:hidden"
             onClick={() => setOpen(true)}
             aria-label="Open menu"
           >
@@ -85,7 +85,7 @@ export default function Nav() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            className="fixed inset-0 z-50 flex flex-col bg-ink-950/95 px-6 pb-10 pt-6 backdrop-blur-xl md:hidden"
+            className="fixed inset-0 z-50 flex flex-col bg-ink-950/95 px-6 pb-10 pt-6 backdrop-blur-xl lg:hidden"
           >
             <div className="flex justify-end">
               <button type="button" onClick={() => setOpen(false)} className="grid h-10 w-10 place-items-center rounded-full border border-white/10" aria-label="Close menu">

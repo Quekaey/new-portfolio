@@ -4,7 +4,7 @@ Personal portfolio of **Felix Udeine**, a full-stack software engineer.
 
 **Live:** https://felix-folio.netlify.app
 
-A fast, animated single-page site covering experience, featured case studies, projects, skills, awards, reviews and a working contact form. Visitors can download the resume as PDF or Word.
+A fast, animated single-page site covering experience, featured case studies, live client websites, skills, awards, reviews and a working contact form. Visitors can download the resume as PDF or Word.
 
 ## Tech stack
 
@@ -35,6 +35,7 @@ site/
 │   ├── profile.png         # hero portrait
 │   ├── fe.png              # favicon
 │   ├── images/reviews/     # reviewer avatars (240×240)
+│   ├── images/live/        # Live Works screenshots (960×1500)
 │   └── resume/             # Felix_Udeine_Resume.pdf / .docx
 ├── scripts/
 │   ├── make_resume.py      # generates the Word resume
@@ -56,7 +57,7 @@ Almost every change happens in `src/data/content.ts`. You rarely need to touch t
 | Jobs on the timeline | `experience` (newest first). Set `current: true` on the present role. |
 | Older roles in the collapsed list | `additionalExperience` |
 | Featured case studies | `caseStudies` |
-| Project cards | `projects`. `category` must be `"Client"`, `"Web App"` or `"UI/UX"`. |
+| Live client websites | `liveWorks`. Put a 960×1500 screenshot in `public/images/live/`. `featured: true` gives a large card. `group` sets the filter. |
 | Skills | `skillGroups` |
 | Reviews | `testimonials`. Put the photo in `public/images/reviews/`. `show: false` hides an entry. |
 | Awards, education | `awards`, `education` |
