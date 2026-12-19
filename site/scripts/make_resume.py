@@ -95,7 +95,7 @@ for k, v in [
     ("Testing & Security", "Jest, Vitest, PHPUnit, JWT, OAuth, RBAC, Sanctum"),
     ("API & Integrations", "REST APIs, webhooks, Stripe, Paystack, Flutterwave, VTpass, Odoo 17"),
     ("AI & Automation", "Ollama, n8n, Chatwoot, LLM integration, workflow automation"),
-    ("SEO", "Technical & on-page SEO, XML sitemaps, site speed optimization, mobile responsiveness, analytics integration"),
+    ("SEO", "Technical & on-page SEO, Google Search Console, Google Analytics, XML sitemaps, site speed optimization"),
 ]:
     labeled(k, v)
 

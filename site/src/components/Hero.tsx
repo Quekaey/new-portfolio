@@ -1,12 +1,14 @@
 import { motion, useScroll, useTransform } from "framer-motion";
 import { ArrowDownRight, ArrowRight, MapPin } from "lucide-react";
-import { useRef } from "react";
+import { Fragment, useRef } from "react";
 import { marquee, profile, socials } from "../data/content";
 import { socialIcon } from "./icons";
 import { Magnetic, ease } from "./motion";
 import ResumeButton from "./ResumeButton";
 
-const words = ["Building", "software", "that", "ships,", "scales", "and", "gets", "hired."];
+// Multi-word entries never break across lines; this keeps "and" off a line of its own.
+// The last entry gets the gradient highlight.
+const words = ["Building", "software", "that", "ships,", "scales and", "delivers results."];
 
 export default function Hero() {
   const ref = useRef<HTMLElement>(null);
@@ -57,16 +59,20 @@ export default function Hero() {
 
           <h1 className="mt-4 text-[2.6rem] font-semibold leading-[1.05] sm:text-6xl lg:text-7xl">
             {words.map((w, i) => (
-              <span key={i} className="mr-[0.25em] inline-block overflow-hidden pb-1 align-top">
-                <motion.span
-                  className={`inline-block ${i >= 6 ? "text-gradient animate-shine" : ""}`}
-                  initial={{ y: "110%" }}
-                  animate={{ y: 0 }}
-                  transition={{ duration: 0.9, ease, delay: 0.3 + i * 0.06 }}
-                >
-                  {w}
-                </motion.span>
-              </span>
+              <Fragment key={i}>
+                <span className="inline-block overflow-hidden pb-1 align-top">
+                  <motion.span
+                    className={`inline-block ${i === words.length - 1 ? "text-gradient animate-shine" : ""}`}
+                    initial={{ y: "110%" }}
+                    animate={{ y: 0 }}
+                    transition={{ duration: 0.9, ease, delay: 0.3 + i * 0.06 }}
+                  >
+                    {w}
+                  </motion.span>
+                </span>
+                {/* A real space, so screen readers and search engines read separate words. */}
+                {i < words.length - 1 && " "}
+              </Fragment>
             ))}
           </h1>
 
