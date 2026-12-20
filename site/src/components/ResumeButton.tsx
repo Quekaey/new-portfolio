@@ -46,19 +46,18 @@ export default function ResumeButton({ variant = "primary", size = "md", label =
       if (!ref.current?.contains(t) && !menuRef.current?.contains(t)) setOpen(false);
     };
     const onKey = (e: KeyboardEvent) => e.key === "Escape" && setOpen(false);
-    // A fixed menu would drift away from its button, so close it when the page moves.
-    const close = () => setOpen(false);
+    // The menu is fixed-position, so re-anchor it to the button whenever the page scrolls or resizes.
     document.addEventListener("pointerdown", onDown);
     document.addEventListener("keydown", onKey);
-    window.addEventListener("resize", close);
-    window.addEventListener("scroll", close, true);
+    window.addEventListener("resize", place);
+    window.addEventListener("scroll", place, true);
     return () => {
       document.removeEventListener("pointerdown", onDown);
       document.removeEventListener("keydown", onKey);
-      window.removeEventListener("resize", close);
-      window.removeEventListener("scroll", close, true);
+      window.removeEventListener("resize", place);
+      window.removeEventListener("scroll", place, true);
     };
-  }, [open]);
+  }, [open, align]);
 
   const options = [
     { href: resume.pdf, label: "PDF document", ext: ".pdf", Icon: FileText },
