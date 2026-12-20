@@ -75,7 +75,7 @@ export default function Experience() {
             type="button"
             onClick={() => setShowMore((s) => !s)}
             aria-expanded={showMore}
-            className="inline-flex items-center gap-2 text-sm font-medium text-slate-300 hover:text-white"
+            className="-my-2.5 inline-flex items-center gap-2 py-2.5 text-sm font-medium text-slate-300 hover:text-white"
           >
             Additional experience
             <ChevronDown size={16} className={`transition-transform ${showMore ? "rotate-180" : ""}`} />

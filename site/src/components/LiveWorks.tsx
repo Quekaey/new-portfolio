@@ -59,7 +59,7 @@ function FeaturedCard({ work, index }: { work: LiveWork; index: number }) {
             href={work.url}
             target="_blank"
             rel="noreferrer"
-            className="inline-flex items-center gap-1.5 text-sm font-semibold text-white transition hover:text-accent-cyan"
+            className="-my-2.5 inline-flex items-center gap-1.5 py-2.5 text-sm font-semibold text-white transition hover:text-accent-cyan"
           >
             Visit live site <ArrowUpRight size={16} className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
           </a>
