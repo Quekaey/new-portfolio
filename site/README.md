@@ -55,6 +55,7 @@ Almost every change happens in `src/data/content.ts`. You rarely need to touch t
 | --- | --- |
 | Name, tagline, summary, email, phone | `profile` |
 | Jobs on the timeline | `experience` (newest first). Set `current: true` on the present role. |
+| Older roles in the collapsed list | `additionalExperience` |
 | Featured case studies | `caseStudies` |
 | Live client websites | `liveWorks`. Put a 960×1500 screenshot in `public/images/live/`. `featured: true` gives a large card. `group` sets the filter. |
 | Skills | `skillGroups` |
