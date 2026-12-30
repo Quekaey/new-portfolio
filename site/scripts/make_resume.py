@@ -154,16 +154,6 @@ heading("Honors & Awards")
 para("CEO’s Award for Excellence | Layer3 Limited | 2024", after=1)
 para("Silent Hero Award | Layer3 Limited | 2025")
 
-heading("Additional Experience")
-for line in [
-    "Webflow / WordPress Developer & UI/UX Designer | Gabadigital | 2024",
-    "Web Developer / IT Support Officer | Reumssky Business World | 2022 – 2023",
-    "Full-Stack Developer | Locus Connect | 2022",
-    "Full-Stack Developer | Learnxplore | 2021 – 2022",
-    "Earlier web development and IT support roles | 2018 – 2020",
-]:
-    para(line, after=1)
-
 heading("Education")
 para("Bachelor of Science (BSc) Computer Science | Hill City University Benin", bold=True)
 para("2017 – 2020 | Benin Republic | Upper Second Class Honours")

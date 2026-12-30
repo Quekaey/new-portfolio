@@ -1,13 +1,11 @@
-import { AnimatePresence, motion, useScroll } from "framer-motion";
-import { ChevronDown } from "lucide-react";
-import { useRef, useState } from "react";
-import { additionalExperience, experience } from "../data/content";
+import { motion, useScroll } from "framer-motion";
+import { useRef } from "react";
+import { experience } from "../data/content";
 import { Reveal, SectionHeading } from "./motion";
 
 export default function Experience() {
   const listRef = useRef<HTMLOListElement>(null);
   const { scrollYProgress } = useScroll({ target: listRef, offset: ["start 70%", "end 60%"] });
-  const [showMore, setShowMore] = useState(false);
 
   return (
     <section id="experience" className="section">
@@ -69,37 +67,6 @@ export default function Experience() {
             </li>
           ))}
         </ol>
-
-        <Reveal className="mt-10 sm:ml-16">
-          <button
-            type="button"
-            onClick={() => setShowMore((s) => !s)}
-            aria-expanded={showMore}
-            className="-my-2.5 inline-flex items-center gap-2 py-2.5 text-sm font-medium text-slate-300 hover:text-white"
-          >
-            Additional experience
-            <ChevronDown size={16} className={`transition-transform ${showMore ? "rotate-180" : ""}`} />
-          </button>
-          <AnimatePresence initial={false}>
-            {showMore && (
-              <motion.ul
-                initial={{ height: 0, opacity: 0 }}
-                animate={{ height: "auto", opacity: 1 }}
-                exit={{ height: 0, opacity: 0 }}
-                className="mt-4 divide-y divide-white/5 overflow-hidden rounded-2xl border border-white/[0.07]"
-              >
-                {additionalExperience.map((a) => (
-                  <li key={a.company + a.title} className="flex flex-wrap items-center justify-between gap-2 px-5 py-4 text-sm">
-                    <span className="text-slate-200">
-                      {a.title} <span className="text-slate-500">· {a.company}</span>
-                    </span>
-                    <span className="font-mono text-xs text-slate-500">{a.period}</span>
-                  </li>
-                ))}
-              </motion.ul>
-            )}
-          </AnimatePresence>
-        </Reveal>
       </div>
     </section>
   );

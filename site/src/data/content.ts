@@ -149,14 +149,6 @@ export const experience: Role[] = [
   },
 ];
 
-export const additionalExperience = [
-  { title: "Webflow / WordPress Developer & UI/UX Designer", company: "Gabadigital", period: "2024" },
-  { title: "Web Developer / IT Support Officer", company: "Reumssky Business World", period: "2022 – 2023" },
-  { title: "Full-Stack Developer", company: "Locus Connect", period: "2022" },
-  { title: "Full-Stack Developer", company: "Learnxplore", period: "2021 – 2022" },
-  { title: "Web development & IT support roles", company: "Various", period: "2018 – 2020" },
-];
-
 export const caseStudies = [
   {
     kicker: "Legal Tech · Notairex",
